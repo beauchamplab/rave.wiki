@@ -94,6 +94,21 @@ source('https://raw.githubusercontent.com/dipterix/instrave/master/R/hello.R')
 
 If you fail, don't worry, try it several times, since there are so many packages to be installed and "turn R off and on again" is the easiest way to clean the installation environment :) However, if you try more than five times and still get errors, this might be an issue. Please report the issue on Github or contact me via my [email](mailto:dipterix.wang@gmail.com?Subject=[RAVE_Issues_Github]&Body=Hi%20Dipterix).
 
+
+![Warning Message in RStudio](https://github.com/dipterix/instrave/blob/master/img/installation/restart%20warnings.PNG)
+
+_* You might see the following message several times. Press "Yes". After restarted, run the command above again._
+
+If you see console having the following output, then `RAVE` is installed
+
+```
+Loading required package: rave
+--------------------
+Active modules: 
+ - Condition Explorer
+Please edit [~/rave_modules/modules.csv]
+...
+```
 Then you will see that `RAVE` is installed and attached. Type 
 
 ```
