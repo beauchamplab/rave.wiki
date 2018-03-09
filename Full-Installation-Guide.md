@@ -34,7 +34,7 @@ Before installation, you might want to check you system:
 Here I tested installations on these operating systems: (as of 03/03/2018)
 
 * [MacOS](#macos) (El-Captain or higher)
-* Windows (10 or higher, `SUMA` will be disabled on Windows)
+* [Windows](#windows) (10 or higher, `SUMA` will be disabled on Windows)
 * Linux (To be tested)
 
 ### MacOS
@@ -54,6 +54,25 @@ Or if you have `AFNI` installed, you must have Xcode installed, then you need xc
 ```
 xcode-select --install
 ```
+
+3. RStudio
+
+[https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/)
+
+
+### Windows
+
+On Windows, RAVE is limited because *AFNI* doesn't support windows. However, most of RAVE functions should work. To install RAVE, you need to have *bash* enabled on Windows 10.
+
+It's easy to install on Windows. 
+
+1. First, go to Cran-R official website and download install the latest R:
+
+[https://cran.r-project.org/bin/windows/base/](https://cran.r-project.org/bin/windows/base/)
+
+2. After installing R, download and install *Rtools*. Please install the latest version:
+
+[https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/)
 
 3. RStudio
 
