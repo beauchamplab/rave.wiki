@@ -1,8 +1,8 @@
 *(table of content)*
 
 * [Prerequisites](#prerequisites)
-* [R Environment Setup](#renvironmentsetup)
-* [RAVE install](#raveinstall)
+* [R Environment Setup](#r-environment-setup)
+* [RAVE install](#rave-install)
 
 In this section, you'll install R, RStudio, devtools and all other dependencies.
 
