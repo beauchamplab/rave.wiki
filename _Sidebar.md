@@ -1,5 +1,9 @@
-[Full Installation Guide](Full-Installation-Guide)
+[Full installation guide](Full-Installation-Guide)
 * [Prerequisites](Full-Installation-Guide#step-1-prerequisites)
-* [R Environment Setup](Full-Installation-Guide#step-2-r-environment-setup)
+* [R environment setup](Full-Installation-Guide#step-2-r-environment-setup)
 * [RAVE install](Full-Installation-Guide#step-3-rave-install)
-* [Common Questions](Full-Installation-Guide#common-questions)
+* [Common questions](Full-Installation-Guide#common-questions)
+
+A quick guide through RAVE
+
+[]
