@@ -7,6 +7,16 @@
 A quick guide through RAVE
 
 [Start to use RAVE](Start-to-use-RAVE-on-your-own-data)
-* [Data Repository](Start-to-use-RAVE-on-your-own-data#data-repository) (Add your own data to RAVE repository)
-* [Preprocess](Start-to-use-RAVE-on-your-own-data#preprocess) (Convert raw data to RAVE format)
-* [Modules](Start-to-use-RAVE-on-your-own-data#modules) (Mount, enable, disable modules)
+* [Data Repository](Start-to-use-RAVE-on-your-own-data#data-repository)
+* [Preprocess](Start-to-use-RAVE-on-your-own-data#preprocess)
+* [Modules](Start-to-use-RAVE-on-your-own-data#modules)
+
+Default Modules
+* Condition Explore
+
+RAVE to SUMA
+
+Customize RAVE
+
+Write RAVE Modules
+
