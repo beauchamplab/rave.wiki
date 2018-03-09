@@ -11,7 +11,7 @@ In this section, you'll install R, RStudio, devtools and all other dependencies.
 
 Before installation, you might want to check you system:
 
-## Prerequisites
+# Step 1: Prerequisites
 
 `RAVE` is developed on both MacOS and Windows.
 
@@ -27,7 +27,7 @@ Before installation, you might want to check you system:
 * Intel i3 CPU
 * 8 GB RAM
 
-## R Environment Setup
+# Step 2: R Environment Setup
 
 `RAVE` is developed and built in `R`, therefore, you need to install `R` as its environment.
 
@@ -37,7 +37,7 @@ Here I tested installations on these operating systems: (as of 03/03/2018)
 * [Windows](#windows) (10 or higher, `SUMA` will be disabled on Windows)
 * Linux (To be tested)
 
-### MacOS
+## MacOS
 
 *(Tested on El-Captain and High-Sierra)*
 
@@ -60,7 +60,7 @@ xcode-select --install
 [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/)
 
 
-### Windows
+## Windows
 
 On Windows, RAVE is limited because *AFNI* doesn't support windows. However, most of RAVE functions should work. To install RAVE, you need to have *bash* enabled on Windows 10.
 
@@ -78,7 +78,7 @@ It's easy to install on Windows.
 
 [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/)
 
-## RAVE install
+# Step 3: RAVE install
 
 **If you have installed RStudio, open it, or if you are using terminal/command line, type `R` to enter R.**
 
@@ -134,7 +134,7 @@ init_app()
 ```
 
 
-## Common Questions
+# Common Questions
 
 Here listed some common questions that might answer your questions.
 
