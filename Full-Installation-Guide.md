@@ -63,9 +63,9 @@ xcode-select --install
 
 **If you have installed RStudio, open it, or if you are using terminal/command line, type `R` to enter R.**
 
-There are two ways to install RAVE. 
+There are two ways to install RAVE. The first method install `RAVE` with a script, if you are not familiar with `R`, this could be a good choice. The second one is recommended for those who has written scripts in `R` before.
 
-### 1. Automatically install recommended version of RAVE (strongly recommended)
+### 1. Automatically install recommended version of RAVE 
 
 I have written a very simple and easy script for you. Open R, or RStudio, enter:
 
@@ -78,10 +78,42 @@ If you fail, don't worry, try it several times, since there are so many packages
 Then you will see that `RAVE` is installed and attached. Type 
 
 ```
+require(rave)
 init_app()
 ```
 
 Enjoy :)
+
+### 2 Manually install RAVE (For `RAVE` module writers)
+
+Inside of R, install `devtools` and `rhdf5` by typing the following commands:
+
+*(Install devtools)*
+
+```
+install.packages('devtools')
+```
+
+*(Install `rhdf5` and `HDF5Array` from Bioconductor)*
+
+```
+source("https://bioconductor.org/biocLite.R")
+biocLite(c("rhdf5", "HDF5Array"), suppressUpdates = T, suppressAutoUpdate = T)
+```
+
+*(Install `RAVE`)*
+
+```
+devtools::install_github('beauchamplab/rave', ref = 'rave-dipterix')
+```
+
+After installing `RAVE`, type the following command to test it.
+
+```
+require(rave)
+init_app()
+```
+
 
 ## Common Questions
 
@@ -89,4 +121,8 @@ Here listed some common questions that might answer your questions.
 
 **Q: When I install `RAVE` from script that you wrote, R keeps asking me to restart before installing new packages. What should I do?**
 
-A: 
+A: Press `YES`, and R will re-launch and install dependencies with clean environment. This might occur several times depending on the number of packages to update (usually two to four). However, after re-launching your R, you need to run the following code again to continue installing `RAVE`.
+
+```
+source('https://raw.githubusercontent.com/dipterix/instrave/master/R/hello.R')
+```
