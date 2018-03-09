@@ -3,6 +3,7 @@
 * [Prerequisites](#prerequisites)
 * [R Environment Setup](#r-environment-setup)
 * [RAVE install](#rave-install)
+* [Common Questions](#common-questions)
 
 In this section, you'll install R, RStudio, devtools and all other dependencies.
 
@@ -81,3 +82,11 @@ init_app()
 ```
 
 Enjoy :)
+
+## Common Questions
+
+Here listed some common questions that might answer your questions.
+
+**Q: When I install `RAVE` from script that you wrote, R keeps asking me to restart before installing new packages. What should I do?**
+
+A: 
