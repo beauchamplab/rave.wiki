@@ -96,7 +96,7 @@ to enter preprocess app. There are three major steps here:
 
 * [Notch filter](#notch-filter): filter out 60 Hz (&plusmn;1), 120 Hz (&plusmn;2), 180 Hz (&plusmn;2)
 * [Common average reference](#common-average-reference): Select channels that are valid, calculate mean as reference signal
-* Wavelet transformation: Perform wavelet, generating both power and phase blocks
+* [Wavelet](#wavelet) transformation: Perform wavelet, generating both power and phase blocks
 
 Before starting any process, you need to load subject data first:
 
@@ -122,6 +122,45 @@ Go to `Notch Filter` section, press "Apply Notch Filter" once you saved channel 
 
 ![Notch filter signal plots](https://github.com/dipterix/instrave/blob/master/img/preprocess/notch1.PNG)
 
+Once finished preliminary screening, go to the next step (CAR)
+
 ### Common average reference
+
+Load notch filtered signals (this might take a while for the first time), and you will see the CAR plot with every channels lined up:
+
+![CAR plot](https://github.com/dipterix/instrave/blob/master/img/preprocess/car1.PNG)
+
+_TODO: Add descriptions about this module_
+
+Once finished screening, you can press button `Calculate Average` to generate CAR signal, then you will see a select box appear, with your current reference channels as follows. Also this CAR signal will be rendered in the CAR plot area, with **azure color**.
+
+![CAR plot](https://github.com/dipterix/instrave/blob/master/img/preprocess/car2.PNG)
+
+_* In this case, there are only seven channels and I didn't exclude any one_
+
+After `Apply CAR`, go to `Post-CAR` tab, and you can see pre- vs. post-CAR comparisons
+
+![CAR plot](https://github.com/dipterix/instrave/blob/master/img/preprocess/car3.PNG)
+
+_* If you are unsatisfied with some channels, you can always go to `Globals` and change settings. However, you need to **Re-run** CAR to calculate again after changing settings._
+
+Once you are satisfied with CAR results, go to `Wavelet` and perform the last step in preprocessing module.
+
+### Wavelet
+
+Before applying wavelet, you need to check the channels to be applied by looking at top part of wavelet input box. 
+
+![Wavelet sidebar](https://github.com/dipterix/instrave/blob/master/img/preprocess/wavelet1.PNG)
+
+There are a few options for wavelet:
+
+* __Frequency range__: Range of frequencies to apply wavelet
+* __Frequency step size__: By default 2, this means if your frequency range is [2,200], your final power frequencies will be 2, 4, 6, ..., 200
+* __Number of wavelet cycles__: Default 7, for phase resolution
+* __Target sample rate__: Default 100. The result will be down-sampled to 100 Hz. 
+* __Parallel, number of cores__: Default is number of cores your CPU has, you can adjust this number to any integer from 1 to the default number. For example, your CPU has 4 cores, you can set 3 cores here and leave one core to edit your paper, watch movies etc.
+
+After all set, press `Run Wavelet` and wait, or go home :)
+
 
 # Modules
