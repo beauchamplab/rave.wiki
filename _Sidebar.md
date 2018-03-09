@@ -11,11 +11,10 @@
 **[Start to use RAVE](Start-to-use-RAVE-on-your-own-data)**
 * [Data Repository](Start-to-use-RAVE-on-your-own-data#data-repository)
 * [Preprocess](Start-to-use-RAVE-on-your-own-data#preprocess)
-* [Modules](Start-to-use-RAVE-on-your-own-data#modules)
 
 **RAVE & SUMA**
 
+**[RAVE Modules](rave-modules)**
+* [Default modules](rave-modules#default-modules)
+
 **Customize RAVE**
-
-**Write RAVE Modules**
-
