@@ -1,11 +1,4 @@
-(To launch preprocess module)
-
-```
-require(rave)  # Loading package
-rave_pre_process()
-```
-
-<hr />
+`RAVE` comes with
 
 *(Table of content)*
 
