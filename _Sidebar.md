@@ -15,6 +15,8 @@
 **RAVE & SUMA**
 
 **[RAVE Modules](rave-modules)**
-* [Default modules](rave-modules#default-modules)
+* [Module Location](RAVE-Modules#module-location)
+* [Manage your Modules](RAVE-Modules#manage-your-modules)
+* [Default modules](RAVE-Modules#default-modules)
 
 **Customize RAVE**
