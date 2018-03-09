@@ -1,2 +1,6 @@
-Please visit wiki at [Beauchamp's lab](https://openwetware.org/wiki/Beauchamp:RAVE).
+# RAVE - User Guide
+
+
+
+For more information, please visit wiki at [Beauchamp's lab](https://openwetware.org/wiki/Beauchamp:RAVE).
 
