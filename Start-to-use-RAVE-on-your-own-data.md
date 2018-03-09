@@ -97,6 +97,7 @@ to enter preprocess app. There are three major steps here:
 * [Notch filter](#notch-filter): filter out 60 Hz (&plusmn;1), 120 Hz (&plusmn;2), 180 Hz (&plusmn;2)
 * [Common average reference](#common-average-reference): Select channels that are valid, calculate mean as reference signal
 * [Wavelet](#wavelet) transformation: Perform wavelet, generating both power and phase blocks
+* [Epoching](#epoching): Generate epoch files, telling RAVE when the trails start
 
 Before starting any process, you need to load subject data first:
 
@@ -144,7 +145,7 @@ After `Apply CAR`, go to `Post-CAR` tab, and you can see pre- vs. post-CAR compa
 
 _* If you are unsatisfied with some channels, you can always go to `Globals` and change settings. However, you need to **Re-run** CAR to calculate again after changing settings._
 
-Once you are satisfied with CAR results, go to `Wavelet` and perform the last step in preprocessing module.
+Once you are satisfied with CAR results, go to `Wavelet` and perform wavelet in preprocessing module.
 
 ### Wavelet
 
@@ -160,7 +161,12 @@ There are a few options for wavelet:
 * __Target sample rate__: Default 100. The result will be down-sampled to 100 Hz. 
 * __Parallel, number of cores__: Default is number of cores your CPU has, you can adjust this number to any integer from 1 to the default number. For example, your CPU has 4 cores, you can set 3 cores here and leave one core to edit your paper, watch movies etc.
 
-After all set, press `Run Wavelet` and wait, or go home :)
+After all set, press `Run Wavelet` and wait, or go home :) Once wavelet is finished, a pop-up message will inform you. Then you can go to `Post-Wavelet` tab to view the results
 
+![Wavelet sidebar](https://github.com/dipterix/instrave/blob/master/img/preprocess/wavelet2.PNG)
+
+### Epoching
+
+_You need to edit epoching files on your own. TODO: define epoching file format here, and write example script(?)_
 
 # Modules
