@@ -85,4 +85,43 @@ Enter your project name `Demo`, and subject code `YAY` and press button `Load`.
 
 # Preprocess
 
+You can use R script `rave::rave_pre_process()`, or
+
+```
+require(rave)
+rave_pre_process()
+```
+
+to enter preprocess app. There are three major steps here:
+
+* [Notch filter](#notch-filter): filter out 60 Hz (&plusmn;1), 120 Hz (&plusmn;2), 180 Hz (&plusmn;2)
+* [Common average reference](#common-average-reference): Select channels that are valid, calculate mean as reference signal
+* Wavelet transformation: Perform wavelet, generating both power and phase blocks
+
+Before starting any process, you need to load subject data first:
+
+> Step 1: Enter subject code and project name
+
+![Enter subject code and project name](https://github.com/dipterix/instrave/blob/master/img/preprocess/1.PNG)
+
+> Step 2: Press "Load" button
+
+![Load button](https://github.com/dipterix/instrave/blob/master/img/preprocess/2.PNG)
+
+> Step 3: Enter channel, blocks, sample rate
+
+![Enter channel, blocks, sample rate](https://github.com/dipterix/instrave/blob/master/img/preprocess/3.PNG)
+
+This information will freeze once Notch filter is applied. Please double check, and press "Update Changes" button.
+
+**Important**: channels must go from `1` consecutively to the maximum channel number. 
+
+### Notch filter
+
+Go to `Notch Filter` section, press "Apply Notch Filter" once you saved channel & block information in the previous steps. Confirm the dialogue, and have half cup of coffee, then you will see the following UI. You can go through all the blocks and channels to find bad/epilepsy channels. If you run `RAVE` on a local machine, you can also export all the channels as PDF files.
+
+![Notch filter signal plots](https://github.com/dipterix/instrave/blob/master/img/preprocess/notch1.PNG)
+
+### Common average reference
+
 # Modules
