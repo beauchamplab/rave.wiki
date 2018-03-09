@@ -4,17 +4,16 @@
 * [RAVE install](Full-Installation-Guide#step-3-rave-install)
 * [Common questions](Full-Installation-Guide#common-questions)
 
-**[A quick guide through RAVE]()**
+**[A quick guide through RAVE](A-quick-guide-through-RAVE)**
+* [A quick example](A-quick-guide-through-RAVE#a-quick-example)
+* [RAVE to SUMA](A-quick-guide-through-RAVE#rave-to-suma)
 
 **[Start to use RAVE](Start-to-use-RAVE-on-your-own-data)**
 * [Data Repository](Start-to-use-RAVE-on-your-own-data#data-repository)
 * [Preprocess](Start-to-use-RAVE-on-your-own-data#preprocess)
 * [Modules](Start-to-use-RAVE-on-your-own-data#modules)
 
-**Default Modules**
-* Condition Explore
-
-**RAVE to SUMA**
+**RAVE & SUMA**
 
 **Customize RAVE**
 
