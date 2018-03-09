@@ -1,7 +1,8 @@
 **This section tells you how to configure `RAVE` for your own projects.**
 
-* [Add your own data to RAVE repository](#data-repository)
-* [Preprocess raw data](#preprocess)
+* [Data Repository](#data-repository) (Add your own data to RAVE repository)
+* [Preprocess](#preprocess) (Convert raw data to RAVE format)
+* [Modules](#modules) (Mount, enable, disable modules)
 
 After installing `RAVE`, if you type `init_app()`, `RAVE` will launch an example module called `Condition Explore` in your default browser, with a demo subject `Subject_RAVE_Demo`. If you ask questions such as "how can I use RAVE on my data?" or "How am I going to mount a module?". Then you probably want to read this section.
 
@@ -81,3 +82,7 @@ rave::rave_pre_process()
 ```
 
 Enter your project name `Demo`, and subject code `YAY` and press button `Load`.
+
+# Preprocess
+
+# Modules
