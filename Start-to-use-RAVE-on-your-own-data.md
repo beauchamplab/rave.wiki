@@ -2,7 +2,6 @@
 
 * [Data Repository](#data-repository) (Add your own data to RAVE repository)
 * [Preprocess](#preprocess) (Convert raw data to RAVE format)
-* [Modules](#modules) (Mount, enable, disable modules)
 
 After installing `RAVE`, if you type `init_app()`, `RAVE` will launch an example module called `Condition Explore` in your default browser, with a demo subject `Subject_RAVE_Demo`. If you ask questions such as "how can I use RAVE on my data?" or "How am I going to mount a module?". Then you probably want to read this section.
 
@@ -168,5 +167,3 @@ After all set, press `Run Wavelet` and wait, or go home :) Once wavelet is finis
 ### Epoching
 
 _You need to edit epoching files on your own. TODO: define epoching file format here, and write example script(?)_
-
-# Modules
