@@ -65,3 +65,13 @@ Let's have an example, say you have a subject `YAY`, it has three experiment blo
 
 ```
 
+**Important**: 
+
+* Your Matlab file format should be `[SUBJECT_CODE]Datafile[BLOCK]_ch[CHANNEL].mat`
+* Channel number must starts from `1`
+
+Once settled, open preprocess module by type 
+
+```
+rave::rave_pre_process()
+```
