@@ -1,5 +1,8 @@
 **This section tells you how to configure `RAVE` for your own projects.**
 
+* [Add your own data to RAVE repository](#data-repository)
+* [Preprocess raw data](#preprocess)
+
 After installing `RAVE`, if you type `init_app()`, `RAVE` will launch an example module called `Condition Explore` in your default browser, with a demo subject `Subject_RAVE_Demo`. If you ask questions such as "how can I use RAVE on my data?" or "How am I going to mount a module?". Then you probably want to read this section.
 
 # Data Repository
@@ -29,6 +32,7 @@ If you look inside, there should be a `Subject` folder in it. The folder name is
 
 Let's have an example, say you have a subject `YAY`, it has three experiment blocks (`008`, `010`, and `012`) and 126 electrodes (channels):
 
+* Project name: `Demo`
 * Subject code: `YAY`
 * Experiment blocks: `008`, `010`, `012`
 * Number of channels: 126
@@ -75,3 +79,5 @@ Once settled, open preprocess module by type
 ```
 rave::rave_pre_process()
 ```
+
+Enter your project name `Demo`, and subject code `YAY` and press button `Load`.
