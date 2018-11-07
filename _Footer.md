@@ -1,1 +1,1 @@
-For more information, please visit wiki at [Beauchamp's lab](https://openwetware.org/wiki/Beauchamp:RAVE).
+This wiki is old and will be updated soon.
