@@ -1,1 +1,1 @@
-This wiki is old and will be updated soon.
+This wiki is **old** and will be updated soon.
