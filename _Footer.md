@@ -1,1 +1,1 @@
-This wiki is **old** and will be updated soon.
+* For tutorials on how to use RAVE, [click here](https://openwetware.org/wiki/Beauchamp:RAVE#Tutorials)
